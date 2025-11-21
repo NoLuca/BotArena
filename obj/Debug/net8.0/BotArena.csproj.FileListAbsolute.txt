@@ -1,0 +1,14 @@
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\bin\Debug\net8.0\BotArena.exe
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\bin\Debug\net8.0\BotArena.deps.json
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\bin\Debug\net8.0\BotArena.runtimeconfig.json
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\bin\Debug\net8.0\BotArena.dll
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\bin\Debug\net8.0\BotArena.pdb
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\obj\Debug\net8.0\BotArena.GeneratedMSBuildEditorConfig.editorconfig
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\obj\Debug\net8.0\BotArena.AssemblyInfoInputs.cache
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\obj\Debug\net8.0\BotArena.AssemblyInfo.cs
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\obj\Debug\net8.0\BotArena.csproj.CoreCompileInputs.cache
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\obj\Debug\net8.0\BotArena.dll
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\obj\Debug\net8.0\refint\BotArena.dll
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\obj\Debug\net8.0\BotArena.pdb
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\obj\Debug\net8.0\BotArena.genruntimeconfig.cache
+D:\Progetti\Codici\Codici quarta\Gioco Thread\BotArena\obj\Debug\net8.0\ref\BotArena.dll
